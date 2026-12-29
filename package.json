@@ -1,0 +1,13 @@
+{
+  "name": "sunder-tv",
+  "version": "1.0.0",
+  "description": "SUNDER TV Browser + Phone Motion Controller Server",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
